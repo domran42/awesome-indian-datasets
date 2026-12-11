@@ -3,6 +3,7 @@
 ## Table of Contents
 
 - [Politics](#politics)
+- [Culture & Heritage](#culture--heritage)
 
 NOTE:
 - **Community Call For Contributions:** Please open pull requests for any socially imporatant dataset that you come across! Thank you :)
@@ -17,3 +18,6 @@ NOTE:
 
 * [Indian Council of Ministers](https://tcpd.ashoka.edu.in/indian-council-of-ministers/): TCPD–ICoM is a dataset on the sociological composition of governments in India, both at the Union and at the State level.
 
+## Culture & Heritage
+
+* [Hindu Temples of India](https://github.com/ta-glich/hindu-temples-india): Open dataset (JSON/CSV, CC BY 4.0) of 57 well-known Hindu temples across 18 states, with town, state, presiding deity and a short note on each.
